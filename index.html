@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nameLix</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="company-name"> nameLix</div>
+        <div class="company-name"> By MaH33r.io</div>
+    </nav>
+
+    <div class="main-container">
+        <div class="container1">
+            <h1>Business Name Generator</h1>
+            <h2 id="tagline">Name Your Brand, Ignite Your Future</h2>
+            <div class="input-group">
+                <label for="keyword">Enter a Keyword:</label>
+                <input type="text" id="keyword" placeholder="e.g., Tech, Food, Fashion">
+            </div>
+            <div class="input-group">
+                <label for="industry">Select Industry:</label>
+                <select id="industry">
+                    <option value="Tech">Tech</option>
+                    <option value="Food">Food</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Finance">Finance</option>
+                </select>
+            </div>
+            <button onclick="generateName()">Generate Name</button>
+
+            <div id="nameResult" class="result"></div>
+
+            <h2>Favorite Names</h2>
+            <ul id="favoritesList"></ul>
+        </div>
+      <div>
+
+        <section>
+            <div class="section-child">
+                <img src="https://namelix.com/img/idea.svg" alt="">
+                <h1>Get name ideas</h1>
+                <p>Namelix generates short, catchy names with a state of the art language model</p>
+            </div>
+            <div class="section-child">
+                <img src="https://namelix.com/img/funnel.svg" alt="">
+                <h1>Filter results</h1>
+                <p>Decide whether you prioritize a shorter name, having a specific keyword or domain extension</p>
+            </div>
+            <div class="section-child">
+                <img src="https://namelix.com/img/heart.svg" alt="">
+                <h1> Save your names</h1>
+                <p>Our algorithm learns from the names you like, giving you better recommendations over time</p>
+            </div>
+        </section>
+        <div class="container2">
+            <div class="child text">
+                <h1 id="tagline">Why a branded name?</h1>
+                <p>For new businesses, naming options can seem quite limited. Short domains are very expensive, yet
+                    longer multi-word names don’t inspire confidence.</p>
+                <p> In 2024 many startups are choosing a short, branded name - a name that’s unique, memorable and
+                    affordable.</p>
+            </div>
+            <div class="child img">
+                <img src="https://namelix.com/img/logos.svg" alt="">
+             
+                
+                    
+            </div>
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 nameLix. All Rights Reserved.
+    </footer>
+</body>
+
+
+
+</html>
